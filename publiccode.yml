@@ -3,7 +3,7 @@
 # More info at https://github.com/italia/publiccode.yml
 
 publiccodeYmlVersion: '0.2'
-name: Django Bootstrap Italia template
+name: Shibboleth IdP Bootstrap Italia template
 releaseDate: '2021-10-23'
 url: 'https://github.com/UniversitaDellaCalabria/design-shibboleth-idp-theme'
 applicationSuite: Shibboleth IdP
@@ -56,7 +56,7 @@ description:
       l'overload,  al fine di dotare il proprio progetto di una interfaccia
       grafica che rispetti le Linee guida di design per i servizi web della
       Pubblica Amministrazione.
-    documentation: 'https://github.com/italia//design-shibboleth-idp-theme'
+    documentation: 'https://github.com/italia/design-shibboleth-idp-theme'
     features:
       - Conforme alle Linee guida di design per i servizi web della Pubblica
         Amministrazione
