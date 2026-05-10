@@ -1,8 +1,8 @@
 # This repository adheres to the publiccode.yml standard by including this
 # metadata file that makes public software easily discoverable.
-# More info at https://github.com/italia/publiccode.yml
+# More info at https://github.com/publiccodeyml/publiccode.yml
 
-publiccodeYmlVersion: '0.2'
+publiccodeYmlVersion: '0'
 name: Shibboleth IdP Bootstrap Italia template
 releaseDate: '2021-10-23'
 url: 'https://github.com/UniversitaDellaCalabria/design-shibboleth-idp-theme'
@@ -27,22 +27,18 @@ maintenance:
       affiliation: unical.it
 legal:
   license: Apache-2.0
-  repoOwner: Università della Calabria
-  authorsFile: AUTHORS
+organisation:
+  name: Università della Calabria
+  uri: 'urn:x-italian-pa:unical'
 localisation:
   availableLanguages:
     - it
   localisationReady: true
-it:
-  countryExtensionVersion: '0.2'
-  riuso:
-    codiceIPA: unical
 description:
   it:
     shortDescription: >-
       Libreria per Shibboleth IdP (ver. > 3.2) che fornisce il template
       Bootstrap Italia conforme alle Linee guida della Pubblica Amministrazione.
-    genericName: Shibboleth IdP Bootstrap Italia
     longDescription: >
       Il tema Bootstrap Italia è lo strumento Bootstrap 4 per lo sviluppo di
       applicazioni web per la Pubblica Amministrazione.
